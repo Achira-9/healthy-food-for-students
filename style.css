@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: white;
+  color: #333;
+}
+
+/* ===== INDEX ONLY ===== */
+.index-only {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.index-only header {
+  text-align: center;
+  padding: 0;
+}
+
+/* ===== HEADER ===== */
+header {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+/* ===== CATEGORY BAR ===== */
+.category-bar {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.category {
+  width: 140px;
+  height: 60px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.category.savory {
+  background: linear-gradient(135deg, #9be7a1, #5fd3c6);
+}
+
+.category.dessert {
+  background: linear-gradient(135deg, #ff6b6b, #ff9a9a);
+}
+
+/* ===== PAGE ===== */
+.page {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.back-home {
+  display: inline-block;
+  margin-bottom: 25px;
+  text-decoration: none;
+  color: #0077cc;
+}
+
+/* ===== MENU GRID ===== */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* ===== MENU CARD ===== */
+.menu-card {
+  border-radius: 20px;
+  padding: 20px;
+  color: white;
+  min-height: 380px;
+}
+
+.menu-card.savory {
+  background: linear-gradient(135deg, #9be7a1, #5fd3c6);
+}
+
+.menu-card.dessert {
+  background: linear-gradient(135deg, #ff6b6b, #ff9a9a);
+}
+
+/* ===== IMAGE (UPDATED HEIGHT) ===== */
+.menu-image {
+  width: 100%;
+  height: 240px;        /* ⭐ เพิ่มความสูงรูป */
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+/* ===== TEXT ===== */
+.menu-card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.menu-card h3 {
+  margin-top: 8px;
+  font-size: 1rem;
+}
+
+.menu-card ul,
+.menu-card ol {
+  margin-left: 18px;
+  font-size: 0.9rem;
+}
+
+/* ===== PAGINATION ===== */
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+/* ===== REALISTIC BUTTON STYLE ===== */
+
+/* Base button style */
+.back-home,
+.pagination a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 22px;
+  border-radius: 999px; /* ปุ่มโค้งแบบ pill */
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+
+  /* มิติและความสมจริง */
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    filter 0.15s ease;
+}
+
+/* Hover: ยกปุ่มขึ้น */
+.back-home:hover,
+.pagination a:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 8px 16px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  filter: brightness(1.05);
+}
+
+/* Active: กดปุ่ม */
+.back-home:active,
+.pagination a:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 3px 6px rgba(0, 0, 0, 0.2),
+    inset 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== CATEGORY COLORS ===== */
+
+/* Savory buttons */
+.savory-page .back-home,
+.savory-page .pagination a {
+  background: linear-gradient(135deg, #9be7a1, #5fd3c6);
+}
+
+/* Dessert buttons */
+.dessert-page .back-home,
+.dessert-page .pagination a {
+  background: linear-gradient(135deg, #ff6b6b, #ff9a9a);
+}
+
+/* ===== REALISTIC CATEGORY BUTTONS ===== */
+
+.category {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 600;
+  letter-spacing: 0.3px;
+
+  /* ความสมจริง */
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    filter 0.15s ease;
+}
+
+/* Hover: ยกปุ่ม */
+.category:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 8px 16px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  filter: brightness(1.05);
+}
+
+/* Active: กดปุ่ม */
+.category:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 3px 6px rgba(0, 0, 0, 0.2),
+    inset 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== CATEGORY COLORS (เดิม แต่เสริมให้ชัดขึ้น) ===== */
+
+.category.savory {
+  background: linear-gradient(135deg, #9be7a1, #5fd3c6);
+}
+
+.category.dessert {
+  background: linear-gradient(135deg, #ff6b6b, #ff9a9a);
+}

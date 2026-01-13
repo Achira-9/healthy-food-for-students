@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>อาหารเพื่อสุขภาพสำหรับนักเรียน</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* ======================================
+   INDEX PAGE – 80 : 20 (THAI VERSION)
+   ====================================== */
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.index-layout {
+  min-height: 100vh;
+  display: flex;
+  overflow: hidden;
+}
+
+/* -------- LEFT 80% -------- */
+.index-left {
+  width: 80%;
+  background: linear-gradient(135deg, #dff3ff, #bfe7ff);
+  padding: 80px 70px;
+  display: flex;
+  align-items: center;
+
+  /* โค้งเว้าเข้าด้านใน เป็นผืนเดียว */
+  clip-path: ellipse(95% 100% at 0% 50%);
+}
+
+.index-left-content {
+  max-width: 600px;
+}
+
+.index-left-content h1 {
+  font-size: 3.4rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #222;
+}
+
+.index-left-content .tagline-main {
+  font-size: 1.3rem;
+  margin-bottom: 22px;
+  color: #333;
+}
+
+.index-left-content .tagline-story {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+/* -------- RIGHT 20% -------- */
+.index-right {
+  width: 20%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.index-right-content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* -------- Responsive -------- */
+@media (max-width: 900px) {
+  .index-layout {
+    flex-direction: column;
+  }
+
+  .index-left,
+  .index-right {
+    width: 100%;
+  }
+
+  .index-left {
+    clip-path: none;
+    padding: 60px 30px;
+    text-align: center;
+  }
+
+  .index-right {
+    padding: 40px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="index-layout">
+
+  <!-- LEFT 80% -->
+  <section class="index-left">
+    <div class="index-left-content">
+
+      <h1>อาหารเพื่อสุขภาพสำหรับนักเรียน</h1>
+
+      <div class="tagline-main">
+        แนะนำเมนูอาหารที่มีคุณค่าทางโภชนาการและสมดุลต่อร่างกาย
+      </div>
+
+      <div class="tagline-story">
+        อาหารทุกจานที่คุณเห็นในเว็บไซต์ของเรา คือเรื่องราวของ
+        ความใส่ใจต่อสุขภาพและความอร่อย ตั้งแต่การเลือกวัตถุดิบ
+        ไปจนถึงวิธีการปรุง ที่นี่คุณจะได้เรียนรู้การสร้างเมนูอาหาร
+        เพื่อชีวิตที่แข็งแรง มีพลัง และเหมาะสมกับนักเรียน
+        ให้การกินเป็นเรื่องง่าย สนุก และเต็มไปด้วยประโยชน์
+      </div>
+
+    </div>
+  </section>
+
+  <!-- RIGHT 20% -->
+  <section class="index-right">
+    <div class="index-right-content">
+      <a href="savory-page1.html" class="category savory">🥗 อาหารคาว</a>
+      <a href="dessert-page1.html" class="category dessert">🍓 ของหวาน</a>
+    </div>
+  </section>
+
+</div>
+
+</body>
+</html>
